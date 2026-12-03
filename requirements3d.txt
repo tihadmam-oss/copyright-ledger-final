@@ -1,0 +1,44 @@
+from pathlib import Path
+
+# Project folder
+project_folder = (
+    Path.home()
+    / "OneDrive"
+    / "Desktop"
+    / "WEBSITE_PEMBAYARAN_KOS"
+)
+
+# Python library requirements
+requirements = """streamlit==1.51.0
+numpy==2.2.6
+pandas==2.2.3
+reportlab==4.4.4
+qrcode==8.2
+pillow==11.3.0
+openpyxl==3.1.5
+"""
+
+# Check project folder
+if not project_folder.is_dir():
+    raise FileNotFoundError(
+        f"Project folder not found: {project_folder}"
+    )
+
+# Create requirements.txt
+file_path = project_folder / "requirements.txt"
+
+file_path.write_text(
+    requirements,
+    encoding="utf-8"
+)
+
+print("=" * 55)
+print("COPYRIGHT LEDGER")
+print("STEP 19 - Requirements Generator")
+print("=" * 55)
+print("STATUS: SUCCESS")
+print("File created: requirements.txt")
+print("Location:", file_path)
+print("=" * 55)
+print(requirements)
+print("Ready for GitHub upload!")

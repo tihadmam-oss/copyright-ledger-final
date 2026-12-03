@@ -1,0 +1,68 @@
+# Virtual environments
+.venv/
+.venv313/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sensitive files
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Development tools
+.vscode/
+.idea/
+.pytest_cache/
+
+# Configuration generator scripts
+digital-2.py
+digital-3.py
+digital-4.py
+
+# Backup files
+*backup*.py
+*.bak
+digital_step*.py
+digital-1-step*.py
+
+# Testing files
+test_data/
+tests_output/
+.coverage
+htmlcov/
+
+# Generated certificates and reports
+certificates/
+exports/
+reports/
+CERT-*.pdf
+CERT-*.png
+testing_report_*
+*_registrations.csv
+*_registrations.xlsx
+*_registrations.json
+*_blockchain.json
+*_registration_report.pdf
+
+# Uploaded media
+uploads/
+uploaded_files/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+~$*
